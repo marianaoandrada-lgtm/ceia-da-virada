@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Ceia da virada</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Escolha o que você leva para a ceia da virada.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#2b2214;--soft:#f8f0de;--mut:#6b5d44;--hot:#7d5a17;--line:#e4d3a8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0}h2{font-size:30px}h3{font-size:20px}p{margin:0}
+.w{max-width:1080px;margin:auto;padding:0 18px}
+button,.btn{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;border:0;border-radius:10px;padding:10px 16px;background:#e3bb55;color:#2b2214;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+input,select{font:16px Figtree,system-ui,sans-serif;min-height:44px;width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:linear-gradient(#fff,#fbf3e0 78%);color:#a67a1c;position:relative;overflow:hidden;min-height:min(620px,82vh);display:flex;flex-direction:column;justify-content:space-between}
+header svg{overflow:visible;display:block;width:100%;height:clamp(300px,48vh,400px)}
+header .w{padding-top:clamp(34px,7vh,64px);text-align:center;position:relative;z-index:1}
+h1{font-size:clamp(50px,13vw,92px);letter-spacing:-.02em;line-height:.95}header p{max-width:36ch;margin:16px auto 0;font-size:19px;line-height:1.4}
+header p.m{font-size:15px;line-height:1.5;opacity:1;color:#2b2214}
+header .btn{margin-top:22px;padding:13px 26px;font-size:17px;border-radius:99px;background:#e3bb55;color:#2b2214}
+.fg{transform-box:fill-box;transform-origin:center;animation:fg 4.5s ease-out infinite}@keyframes fg{0%{transform:scale(.25);opacity:0}25%{opacity:1}60%{transform:scale(1);opacity:1}100%{transform:scale(1.06);opacity:.35}}
+</style>
+<header><div class="w"><h1>Réveillon</h1><p class="m">Decoração e descartáveis:<br>R$ 5 por pessoa no Pix</p><a class="btn" href="#cotas">Escolher minha parte</a></div>
+<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g id="fogos" stroke-linecap="round" stroke-width="4"></g>
+<path d="M0 262Q200 252 400 262T800 262V400H0Z" fill="#efdcae"/><g fill="#fff" opacity=".55"><rect x="330" y="274" width="120" height="4" rx="2"/><rect x="350" y="286" width="70" height="4" rx="2"/><rect x="250" y="280" width="50" height="4" rx="2"/><rect x="500" y="284" width="64" height="4" rx="2"/></g>
+<path d="M352 252h104l-20 24h-66z" fill="#8f6a22"/><path d="M400 246V164l46 74z" fill="#e6c878"/><path d="M394 246V180l-34 58z" fill="#c79a3b"/>
+<path d="M0 300Q130 286 260 300T520 300T800 298V400H0Z" fill="#f7ebcd"/><path d="M0 328Q200 312 400 328T800 326V400H0Z" fill="#fff"/><path d="M0 342Q200 328 400 342T800 340V400H0Z" fill="#d9bb7c"/>
+<g id="gente"></g></svg></header>
+<style>
+#cotas{padding-top:30px;padding-bottom:26px;text-align:center}
+.st{color:var(--mut)}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.c{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}.c p{flex:none;color:var(--mut)}.c p:empty{display:none}.c ul{flex:1;list-style:none;margin:0;padding:0;font-size:15px}.c li{padding:4px 0}.c summary{color:var(--hot);font-weight:600;cursor:pointer;min-height:44px;display:flex;align-items:center}.c form{margin-top:auto}.c h4{margin:10px 0 4px;font:400 18px Marcellus,Georgia,serif}.c ol{margin:8px 0;padding-left:22px}.c ol li{display:list-item;padding:4px 0}.g{align-items:start}
+.s{padding-bottom:30px}.s>.h{color:var(--on);background:var(--c);overflow:hidden}.h .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:150px}.h h2{font-size:clamp(20px,6.1vw,50px)}.h p{margin-top:6px}.h svg{flex:none;width:clamp(112px,31vw,190px);height:150px}
+.s .g{padding-top:18px}.s0,.s4{--c:#e3bb55;--on:#2b2214}.s1,.s3{--c:#faf2de;--on:#2b2214}.s2{--c:#f0dba0;--on:#2b2214}
+.c{border:1px solid var(--line)!important;border-radius:20px!important;background:#fff;box-shadow:0 1px 2px #7d5a1722,0 8px 24px #7d5a1722;padding:20px!important}.c h3{font-size:23px}.c.t{background:var(--soft)!important;box-shadow:none}
+.d{display:flex;flex-wrap:wrap;gap:0 18px}.d details[open]{flex-basis:100%}
+.f:not(.ab) label,.f:not(.ab) input{display:none}.c button{border-radius:99px;min-height:48px}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:20px}.bar{height:12px;border-radius:9px;background:var(--soft);margin:10px auto 0;max-width:460px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#e3bb55;border-radius:9px;transition:width .5s}nav a{color:var(--ink);background:var(--soft);border-radius:99px;padding:10px 14px;min-height:44px;font-weight:600;text-decoration:none}
+.c .dono{font-weight:700;font-size:18px;color:var(--hot);min-height:44px;display:flex;align-items:center;overflow-wrap:anywhere}.c.t{background:var(--soft)}
+[hidden]{display:none!important}
+</style>
+<main><div class="w" id="cotas"><nav aria-label="Partes da ceia"><a href="#s0">Pratos</a><a href="#s1">Acompanhamentos</a><a href="#s2">Petiscos</a><a href="#s3">Sobremesas</a><a href="#s4">Bebidas</a><a href="#pix">Pix</a></nav><p class="st" style="font-size:15px;margin-bottom:14px">Uma opção por pessoa. Casal pega duas. Cerveja e outras bebidas com álcool, cada um leva a sua.</p><p class="st" id="st" role="status">Conferindo quais opções estão livres…</p><div class="bar" aria-hidden="true"><i id="bar"></i></div></div><div id="lista"></div>
+<div class="w"><p class="st" style="padding:26px 0;font-size:14px">As quantidades são para 20 pessoas provarem um pouco de tudo.</p></div>
+<style>
+#org{background:var(--soft);padding:32px 0 48px}.f{display:grid;gap:8px;margin-top:4px}.f label{font-weight:600;font-size:15px}.f button{width:100%}button.b2{background:none;color:var(--hot);border:1px solid var(--line)}button:disabled{opacity:.55;cursor:default}.msg{color:var(--hot);font-size:15px;min-height:0}
+</style>
+<style>
+#pix{background:#e3bb55;color:#2b2214;text-align:center;padding:40px 0 44px}#pix h2{font-size:clamp(32px,8.5vw,52px)}#pix p{max-width:40ch;margin:10px auto 0}#pix .k{font:600 17px/1.4 ui-monospace,Menlo,monospace;background:#fff6df;border-radius:14px;padding:14px 16px;margin:20px auto 14px;max-width:460px;overflow-wrap:anywhere;user-select:all}#pix button{background:#fff;color:#2b2214;border-radius:99px;min-height:50px;padding:12px 28px;font-size:17px}#pix button:disabled{opacity:.75}
+</style>
+<section id="pix"><div class="w"><h2>R$ 5 no Pix</h2><p>Para a decoração e os descartáveis. São R$ 5 por pessoa, então casal manda R$ 10.</p>
+<div class="k" id="chave">A chave Pix vai aparecer aqui</div><button id="cpix" type="button" disabled>Copiar chave Pix</button><p id="pn" role="status"></p></div></section>
+<section id="org"><div class="w"><h2>Quem leva o quê</h2><p style="margin:8px 0 14px">Copie a lista para guardar ou mandar no grupo.</p>
+<button id="cp" type="button">Copiar lista completa</button>
+<textarea id="txt" hidden readonly aria-label="Lista completa" style="width:100%;height:180px;margin-top:10px;font-size:16px"></textarea>
+</div></section></main>
+<script>{
+// Cole entre as aspas o endereço do app da Web do Google (termina em /exec)
+const API='https://script.google.com/macros/s/AKfycbzTFnpeSICVyDl1fO-HlwLdp7-_JylqDG2BAAkv-ILMBKlzkJb4sbcz7kd8az-rqtIBjQ/exec';
+// Chave Pix para os R$ 5 e nome de quem recebe
+const PIX='alepripsi@yahoo.com',PIX_NOME='';
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// [id, título, observação, [[item, preço, 1 = preço estimado]]]
+const S=[["Pratos principais",[
+["lo","Lombo de porco","Leva assado.",['Lombo suíno, peça de 1,6 kg','Alho, limão e temperos']],
+["co","Costela de porco com barbecue","Leva assada.",['Costela suína, peça de 1,1 kg','Molho barbecue, 210 g','Temperos']],
+["f1","Frango assado","Leva assado.",['Frango inteiro, 3 kg','Alho, limão e temperos']],
+["px","Peixe assado com batata","1 travessa.",['Filé de merluza, 500 g','Batata, 1 kg','Tomate e cebola']],
+["la","Lasanha à bolonhesa","1 travessa.",['Carne moída, 500 g','Mussarela, 200 g','Massa de lasanha, 500 g','Molho de tomate, 3 sachês','Cebola e alho']],
+["to","Torta salgada de frango","1 travessa.",['Filé de peito de frango, 600 g','1 dúzia de ovos (usa 3)','Leite, 1 L (usa metade)','Farinha de trigo, 1 kg (usa 2 xícaras)','Óleo, fermento e temperos','Molho de tomate, 1 sachê']]]],
+["Acompanhamentos",[
+["ar","Arroz à grega","Leva pronto, com as passas à parte.",['Uva-passa, 150 g','Arroz, 1 kg (usa 800 g)','Pimentão vermelho','Milho, 1 lata','Ervilha, 1 lata','Cenoura e alho']],
+["fa","Farofa e amendoim","1 vasilha de farofa e 1 pacote de amendoim.",['Amendoim japonês, 400 g','Bacon em pedaço, 250 g','Margarina, 250 g','Farinha de mandioca, 1 kg (usa só 300 g)','Cebola e alho']],
+["sp","Salpicão de frango","Leva pronto e gelado.",['Filé de peito de frango, 600 g','Maionese, 400 g','Batata palha, 100 g','Milho, 1 lata','Cenoura, 250 g']],
+["ma","Salada de batata com maionese","Leva pronta e gelada.",['Batata, 1,5 kg','Maionese, 400 g','1 dúzia de ovos (usa 4)','Cenoura, 250 g']]]],
+["Entradas e petiscos",[
+["pt","Patê com torradas","1 pote de patê de atum e 3 pacotes de torrada.",['Torradas, 3 pacotes de 142 g','Requeijão','Atum, 1 lata','Maionese, 200 g']],
+["fi","Tábua de frios com azeitona","",['Mussarela, 400 g','Presunto, 300 g','Azeitona sem caroço, 240 g']],
+["sa","Salgadinhos","Coxinha, ou troque por pastelzinho. Leva pronto.",['Coxinha congelada, 2 pacotes de 810 g']],
+["fr","Tábua e salada de frutas","Metade em pedaços na tábua, metade em salada.",['Uva sem semente, 2 bandejas de 400 g','1 abacaxi','Banana, 1 kg','Maçã, 500 g']]]],
+["Sobremesas",[
+["pv","Pavê","1 travessa.",['Leite condensado, 2 caixas','Chocolate, barra de 80 g','Leite, 1 L','Biscoito maisena, 1 pacote','Amido de milho','Creme de leite, 1 caixa']],
+["pm","Pudim","1 pudim.",['Leite condensado, 1 caixa','Leite, 1 L (usa 2 medidas da caixa)','6 ovos (usa 3)','Açúcar, 1 xícara']],
+["mo","Mousse de maracujá ou de limão","1 travessa.",['Leite condensado, 2 caixas','Creme de leite, 2 caixas','Suco concentrado de maracujá, 1 garrafa, ou 8 limões']],
+["tb","Torta de limão","1 torta.",['Leite condensado, 1 caixa','Creme de leite, 1 caixa','Biscoito maisena, 1 pacote','Margarina, 250 g','4 limões']],
+["br","Brownie ou bolo com cobertura","1 forma, uns 20 pedaços. Escolha um dos dois.",['Brownie: 2 barras de chocolate de 80 g, 250 g de margarina, 2 xícaras de açúcar, 1 xícara de farinha de trigo e 4 ovos','Bolo: 2 xícaras de farinha de trigo, 1 xícara e meia de açúcar, 1 xícara de chocolate em pó, meia xícara de óleo, 3 ovos e 1 colher de sopa de fermento','Cobertura do bolo: 1 caixa de leite condensado, 1 de creme de leite, 3 colheres de sopa de chocolate em pó e 1 de margarina']]]],
+["Bebidas",[
+["es","Espumantes do brinde","2 garrafas sem álcool, uma taça pequena para cada um.",['2 espumantes sem álcool, 750 ml']],
+["r1","Kit de refrigerantes e gelo","4 refrigerantes de 2 L e 1 saco de gelo.",['Kit de Coca-Cola 2 L + Fanta 2 L','Gelo, 5 kg','2 refrigerantes Indaiá de 2 L']],
+["ag","Kit de água, refrigerante e gelo","10 L de água, 1 refrigerante de 2 L e 1 saco de gelo.",['Água, 2 galões de 5 L','Gelo, 5 kg','1 refrigerante Indaiá de 2 L']]]]];
+// Receitas: id: [[nome, quando fazer, [passos]]]
+const Q={
+lo:[["","Descongele por 2 dias na geladeira. Tempere na véspera e asse no dia 31, em cerca de 1h40.",["Amasse 4 dentes de alho com o suco de 2 limões, 1 colher de sopa rasa de sal e pimenta. Se o lombo já vier temperado, não ponha sal.","Fure a carne com um garfo, espalhe o tempero e deixe na geladeira de um dia para o outro.","Cubra com papel-alumínio e asse a 180 °C por 1 hora.","Tire o papel, regue com o caldo e asse mais 30 a 40 minutos, até dourar.","Corte no meio para conferir: não pode estar rosa. Espere 10 minutos e fatie fino."]]],
+co:[["","Descongele por 1 dia na geladeira. Faça no dia 31, em cerca de 2h15.",["Tempere com 2 colheres de chá de sal, alho e pimenta. Se já vier temperada, pule o sal.","Embrulhe bem em papel-alumínio, com o osso para baixo.","Asse a 180 °C por 1h30 a 2 horas, até a carne começar a soltar do osso.","Abra o papel, pincele o barbecue e deixe mais 15 a 20 minutos a 220 °C.","Corte entre os ossos, em pedaços pequenos, para render."]]],
+f1:[["","Descongele por 2 dias na geladeira. Tempere na véspera e asse no dia 31, em cerca de 2h30.",["Tire os miúdos de dentro do frango. Não precisa lavar.","Misture 5 dentes de alho amassados, suco de 2 limões, 1 colher e meia de sopa de sal, colorau e pimenta. Se já vier temperado, pule o sal.","Passe o tempero por fora, por dentro e debaixo da pele. Deixe na geladeira de um dia para o outro.","Cubra com papel-alumínio e asse a 180 °C por 1h30.","Tire o papel e asse mais 40 a 60 minutos, até dourar.","Fure a parte grossa da coxa: o caldo tem que sair claro, sem rosa. Corte em pedaços."]]],
+px:[["","Descongele de um dia para o outro na geladeira. Faça no dia 31, em cerca de 1 hora.",["Corte a batata em rodelas de meio centímetro e cozinhe em água com sal por 8 minutos.","Tempere o peixe com sal, limão e pimenta. Confira se não tem espinha.","Unte uma travessa e monte: batata, cebola, tomate e o peixe por cima.","Regue com azeite e asse a 200 °C por 25 minutos, até o peixe soltar em lascas."]]],
+la:[["","Monte na véspera e asse no dia 31. Cerca de 1h15.",["Refogue a cebola e o alho e junte a carne moída. Mexa até secar e perder o rosa.","Junte os 3 sachês de molho e 1 xícara de água. Cozinhe 10 minutos e acerte o sal.","Veja na embalagem se a massa vai direto ao forno. Se não for, cozinhe antes.","Monte em camadas: molho, massa, molho e mussarela. Termine com molho e queijo. Se sobrar massa, tudo bem.","Cubra com papel-alumínio e asse a 200 °C por 30 minutos. Tire o papel e deixe mais 10, até dourar."]]],
+to:[["","Pode fazer na véspera e guardar na geladeira. Cerca de 1h30.",["Cozinhe o frango em água com sal por 20 minutos e desfie.","Refogue alho e cebola, junte o frango e o molho de tomate e deixe quase secar.","Bata no liquidificador 3 ovos, 2 xícaras de leite, meia xícara de óleo, 2 xícaras de farinha e 1 colher de chá de sal.","Junte 1 colher de sopa de fermento e bata só para misturar.","Ponha metade da massa numa travessa untada, depois o recheio e o resto da massa.","Asse a 180 °C por 40 a 45 minutos, até o palito sair limpo."]]],
+ar:[["","Faça no dia 31. Cerca de 40 minutos.",["Refogue o alho no óleo, junte 800 g de arroz (umas 4 xícaras) e a cenoura em cubinhos.","Ponha 8 xícaras de água quente e 1 colher de sopa rasa de sal.","Quando ferver, abaixe o fogo, tampe e cozinhe uns 15 minutos, até secar.","Desligue, espere 10 minutos e solte com um garfo.","Misture o pimentão picadinho, o milho e a ervilha escorridos. Leve as passas num potinho."]]],
+fa:[["","Pode fazer na véspera. Cerca de 25 minutos.",["Corte o bacon em cubinhos e frite em fogo médio até dourar. Não precisa de óleo.","Junte 2 colheres de sopa de margarina, 1 cebola picada e 2 dentes de alho. Refogue até murchar.","Abaixe o fogo e junte 300 g de farinha (umas 2 xícaras) aos poucos, sem parar de mexer.","Mexa por 5 minutos, até ficar soltinha e tostada. Se estiver seca, ponha mais margarina.","Prove antes de pôr sal, porque o bacon já é salgado. Guarde em pote fechado, na geladeira.","O amendoim é só abrir na hora."]]],
+sp:[["","Faça no dia 31 de manhã. Cerca de 45 minutos.",["Cozinhe o frango em água com sal por 20 minutos, desfie e deixe esfriar bem.","Rale a cenoura e escorra o milho.","Misture tudo com a maionese aos poucos, até ficar cremoso. Acerte o sal.","Guarde na geladeira até a hora de servir.","Ponha a batata palha só na hora, para não murchar."]]],
+ma:[["","Faça no dia 31 de manhã. Cerca de 45 minutos.",["Corte a batata e a cenoura em cubos e cozinhe em água com sal por 10 a 15 minutos. Tem que ficar macia, sem desmanchar.","Cozinhe 4 ovos por 10 minutos, descasque e pique.","Escorra e deixe tudo esfriar bem.","Misture com a maionese e acerte o sal.","Leve gelada e só tire da geladeira na hora de servir."]]],
+pt:[["","Pode fazer na véspera. 10 minutos.",["Escorra bem o atum.","Misture com o requeijão e 2 colheres de sopa de maionese. Se quiser, pingue limão.","Guarde na geladeira e sirva com as torradas em volta."]]],
+fi:[["","Monte no dia 31. 15 minutos.",["Corte a mussarela em cubos e enrole as fatias de presunto.","Escorra a azeitona e ponha num potinho no meio.","Cubra com filme e deixe na geladeira. Não deixe fora por mais de 2 horas."]]],
+sa:[["","Faça perto da hora de sair. Cerca de 30 minutos.",["Siga o tempo da embalagem. Em geral, frita ainda congelado, em óleo quente e em pequenas porções.","Na airfryer, use 200 °C por 12 a 15 minutos e vire na metade.","Parta um ao meio para ver se esquentou por dentro.","Leve numa forma com papel-toalha, sem tampar, para não murchar."]]],
+fr:[["","Corte no dia 31. 25 minutos.",["Lave bem as frutas e seque.","Tábua: cachos pequenos de uva e fatias de abacaxi.","Salada: pique a maçã, a banana, o resto da uva e do abacaxi.","Misture o caldo do abacaxi ou de um limão, para não escurecer. Deixe na geladeira."]]],
+pv:[["","Faça na véspera, porque precisa gelar umas 6 horas. 30 minutos de preparo.",["Misture na panela, ainda fria, 2 caixas de leite condensado, 3 xícaras de leite e 3 colheres de sopa de amido de milho.","Leve ao fogo médio, mexendo sempre, até engrossar.","Numa travessa, alterne creme e biscoitos molhados rapidamente em leite. Termine com creme.","Derreta o chocolate com o creme de leite em fogo baixo e espalhe por cima.","Cubra e deixe na geladeira."]]],
+pm:[["","Faça na véspera, porque precisa gelar. 20 minutos de preparo e 1h15 de forno.",["Derreta 1 xícara de açúcar em fogo baixo até dourar e espalhe numa forma com furo no meio. Cuidado, queima muito.","Bata 1 caixa de leite condensado, 2 medidas da mesma caixa de leite e 3 ovos.","Despeje na forma, cubra com papel-alumínio e asse em banho-maria a 180 °C por cerca de 1h15.","Está pronto quando a faca sai limpa. Gele por 6 horas e desenforme."]]],
+mo:[["","Faça na véspera. 10 minutos.",["Maracujá: bata no liquidificador as 2 caixas de leite condensado, as 2 de creme de leite e 2 medidas da caixa de creme de suco concentrado.","Limão: misture as 2 caixas de cada e ponha 1 xícara de suco de limão aos poucos, mexendo, até engrossar.","Ponha numa travessa, cubra e gele por 4 horas."]]],
+tb:[["","Faça na véspera, porque precisa gelar. 30 minutos.",["Triture 200 g de biscoito, misture 100 g de margarina derretida e forre uma forma.","Asse a 180 °C por 10 minutos e deixe esfriar.","Misture o leite condensado, o creme de leite e meia xícara de suco de limão. Engrossa sozinho.","Espalhe na massa e gele por 4 horas. Raspe casca de limão por cima."]]],
+br:[["Brownie","Pode fazer na véspera. 45 minutos.",["Derreta as 2 barras de chocolate com 200 g de margarina.","Misture 2 xícaras de açúcar e 4 ovos, um de cada vez.","Junte 1 xícara de farinha e mexa só até sumir.","Asse numa forma média untada, a 180 °C, por 25 a 30 minutos. O meio fica úmido mesmo.","Espere esfriar e corte em uns 20 quadradinhos."]],["Bolo com cobertura","Pode fazer na véspera. 1h15.",["Bata no liquidificador os 3 ovos, o óleo, o açúcar e 1 xícara de água morna.","Passe para uma tigela e misture a farinha e o chocolate em pó. Junte o fermento por último, mexendo de leve.","Asse numa forma untada, a 180 °C, por 35 a 40 minutos, até o palito sair limpo.","Cobertura: leve ao fogo baixo o leite condensado, o chocolate em pó e a margarina, mexendo até soltar do fundo. Desligue e misture meia caixa de creme de leite.","Espalhe sobre o bolo e corte em uns 20 pedaços."]]],
+es:[["Dica","Ponha na geladeira na véspera.",["Sirva uns 70 ml em cada taça, para dar para as 20 pessoas brindarem."]]],
+r1:[["Dica","Ponha as garrafas na geladeira na véspera.",["Compre o gelo só no dia 31 e leve numa caixa térmica."]]],
+ag:[["Dica","Ponha as garrafas na geladeira na véspera.",["Compre o gelo só no dia 31 e leve numa caixa térmica."]]]};
+const K=S.flatMap(s=>s[1]);let D={},on=false;
+let M={};try{M=JSON.parse(localStorage.getItem('ceia')||'{}')}catch{}
+const guarda=()=>{try{localStorage.setItem('ceia',JSON.stringify(M))}catch{}};
+const nome=i=>String(D[i]?.nome||'').trim();
+$('fogos').innerHTML=[[130,120,92,'#c79a3b',0],[300,60,54,'#b08a3e',1.4],[560,110,96,'#dcb65a',.7],[700,50,58,'#c79a3b',2.2],[430,70,46,'#a67c2a',3],[215,190,40,'#dcb65a',2.6],[655,190,38,'#b08a3e',3.5]].map(([x,y,r,c,d])=>`<g class="fg" style="animation-delay:-${d}s">${Array.from({length:18},(_,i)=>{const a=i*Math.PI/9,q=i%2?r:r*.72,C=Math.cos(a),S=Math.sin(a);return `<line x1="${x+C*r*.28}" y1="${y+S*r*.28}" x2="${x+C*q}" y2="${y+S*q}" stroke="${c}"/><circle cx="${x+C*(q+8)}" cy="${y+S*(q+8)}" r="2.5" fill="${c}"/>`}).join('')}</g>`).join('');
+$('gente').innerHTML=[[250,'#7a3b22',1],[284,'#4a2415',.92],[318,'#a8653f',1.04],[486,'#4a2415',1],[520,'#8f5232',.94],[554,'#5d2e1b',1.05]].map(([x,p,z],i)=>`<g transform="translate(${x} 392) scale(${z})"><path d="M-9 -34L${i%2?-20:-17} -62M9 -34L${i%2?17:20} -62" stroke="${p}" stroke-width="5" stroke-linecap="round"/><path d="M-10 -38Q0 -42 10 -38L15 0H-15Z" fill="#fff"/><path d="M3 -40Q8 -39 10 -38L15 0H5Z" fill="#eee3cb"/><circle cy="-50" r="9" fill="${p}"/><path d="M-9 -51a9 9 0 0 1 18 0q-9 -6 -18 0" fill="#20100a"/></g>`).join('');
+const ART=[
+'<ellipse cx="95" cy="118" rx="88" ry="16" fill="#6b4d14"/><ellipse cx="95" cy="110" rx="86" ry="17" fill="#fff"/><ellipse cx="95" cy="107" rx="66" ry="11" fill="#f3e4c0"/><path d="M38 100Q36 50 88 46Q142 42 150 98Q95 116 38 100Z" fill="#a84d20"/><path d="M50 82Q56 56 90 54Q70 66 62 90Z" fill="#dc8746"/><path d="M80 50L72 106M104 48L100 109M127 55L126 107" stroke="#7a3312" stroke-width="4" stroke-linecap="round"/><path d="M26 102q8 -16 20 -4q-6 10 -20 4M146 104q8 -18 24 -6q-8 12 -24 6" fill="#8a9650"/>',
+'<path d="M24 70H166Q160 128 95 128T24 70Z" fill="#fff"/><path d="M112 128Q160 122 166 70H140Q138 112 112 128Z" fill="#e3d2a8"/><path d="M24 70Q34 34 62 44Q84 18 108 38Q146 28 166 70Z" fill="#fff3dc"/><g fill="#cf6f3a"><rect x="58" y="50" width="11" height="7" rx="2"/><rect x="100" y="44" width="11" height="7" rx="2"/><rect x="132" y="56" width="11" height="7" rx="2"/></g><g fill="#8a9650"><circle cx="82" cy="46" r="5"/><circle cx="46" cy="62" r="5"/><circle cx="118" cy="60" r="5"/></g><g fill="#5d2e1b"><ellipse cx="72" cy="62" rx="5" ry="3"/><ellipse cx="98" cy="60" rx="5" ry="3"/><ellipse cx="150" cy="64" rx="5" ry="3"/></g><path d="M22 70H168" stroke="#e3d2a8" stroke-width="5" stroke-linecap="round"/>',
+'<rect x="8" y="96" width="174" height="24" rx="12" fill="#7a3b22"/><rect x="8" y="92" width="174" height="20" rx="10" fill="#b26b40"/><path d="M24 92L88 46L96 92Z" fill="#ffe39a"/><path d="M88 46L112 58L96 92Z" fill="#e9b94c"/><circle cx="56" cy="80" r="5" fill="#e9b94c"/><circle cx="76" cy="70" r="6" fill="#e9b94c"/><g fill="#7c2a55"><circle cx="126" cy="66" r="10"/><circle cx="144" cy="66" r="10"/><circle cx="118" cy="82" r="10"/><circle cx="135" cy="82" r="10"/><circle cx="152" cy="82" r="10"/></g><g fill="#c27aa0"><circle cx="123" cy="63" r="3"/><circle cx="141" cy="63" r="3"/><circle cx="132" cy="79" r="3"/></g><path d="M135 58Q136 46 146 42" stroke="#4d0a1c" stroke-width="4" fill="none" stroke-linecap="round"/>',
+'<ellipse cx="95" cy="118" rx="84" ry="15" fill="#c4a25a"/><ellipse cx="95" cy="110" rx="82" ry="16" fill="#fff"/><path d="M42 106L56 54H134L148 106Q95 122 42 106Z" fill="#f4c46a"/><path d="M112 54H134L148 106Q134 112 118 114Z" fill="#d99a3c"/><path d="M56 54Q95 40 134 54Q138 76 128 80Q120 70 112 86Q102 98 94 78Q84 66 76 84Q64 92 60 72Q54 66 56 54Z" fill="#8a3d14"/><ellipse cx="95" cy="54" rx="39" ry="9" fill="#a9521f"/><ellipse cx="82" cy="52" rx="14" ry="3" fill="#d98a4e"/>',
+'<g transform="rotate(-9 62 80)"><path d="M40 20H84L78 66Q62 82 46 66Z" fill="#fffaf0"/><path d="M42 36H82L78 66Q62 82 46 66Z" fill="#c08f28"/><path d="M62 76V122M44 124H80" stroke="#fffaf0" stroke-width="5" stroke-linecap="round"/><g fill="#fff"><circle cx="56" cy="58" r="3"/><circle cx="67" cy="48" r="3"/><circle cx="62" cy="66" r="2.5"/></g></g><g transform="rotate(9 128 80)"><path d="M106 20H150L144 66Q128 82 112 66Z" fill="#fffaf0"/><path d="M108 36H148L144 66Q128 82 112 66Z" fill="#b5841f"/><path d="M128 76V122M110 124H146" stroke="#fffaf0" stroke-width="5" stroke-linecap="round"/><g fill="#fff"><circle cx="122" cy="50" r="3"/><circle cx="133" cy="60" r="3"/><circle cx="127" cy="68" r="2.5"/></g></g><path d="M95 4V18M80 8L86 20M110 8L104 20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>'
+].map(x=>`<svg viewBox="0 0 190 150" aria-hidden="true">${x}</svg>`);
+$('lista').innerHTML=S.map(([h,l],k)=>`<section class="s s${k}" id="s${k}"><div class="h"><div class="w"><div><h2>${h}</h2><p>${l.length} opções</p></div>${ART[k]}</div></div><div class="w"><div class="g">${l.map(([i,t,d,x])=>`<article class="c" id="c-${i}"><h3>${t}</h3><p>${d}</p><div class="d"><details><summary>O que comprar</summary><ul>${x.map(n=>`<li>${n}</li>`).join('')}</ul></details><details class="mf"><summary>${Q[i][0][0]==='Dica'?'Dica':'Modo de fazer'}</summary>${Q[i].map(([n,q,ps])=>`${n&&n!=='Dica'?`<h4>${n}</h4>`:''}<p>${q}</p><ol>${ps.map(t=>`<li>${t}</li>`).join('')}</ol>`).join('')}</details></div><span class="dono" hidden></span><form class="f" data-i="${i}"><label for="n-${i}">Seu nome</label><input id="n-${i}" maxlength="40" autocomplete="name"><button>Quero essa</button></form><button type="button" class="b2" data-x="${i}" hidden>Desistir desta opção</button><span class="msg" role="alert"></span></article>`).join('')}</div></div></section>`).join('');
+const card=i=>$('c-'+i),msg=(i,t)=>card(i).querySelector('.msg').textContent=t;
+function draw(){for(const [i] of K){const e=card(i),n=nome(i),o=e.querySelector('.dono'),meu=!!(n&&M[i]);o.hidden=!n;o.textContent=n?(meu?'Tudo certo, '+n+'! Essa é sua.':n+' vai levar'):'';
+  e.querySelector('[data-i]').hidden=!!n;e.querySelector('[data-x]').hidden=!meu;e.classList.toggle('t',!!n);}
+ const livres=K.filter(k=>!nome(k[0])).length;$('bar').style.width=(K.length-livres)/K.length*100+'%';if(on)$('st').textContent=livres?(K.length-livres)+' de '+K.length+' já escolhidas':'Mesa completa! Todas as opções foram escolhidas.';}
+async function api(dados){const r=await fetch(API,dados?{method:'POST',body:JSON.stringify(dados)}:{});const j=await r.json();if(j.cotas){D=j.cotas;on=true;
+  for(const i in M)if(!nome(i))delete M[i];guarda()}return j}
+async function enviar(i,dados,bt){if(!API){msg(i,'O site ainda não está ligado à planilha.');return}
+ bt.disabled=true;msg(i,'Salvando…');try{const j=await api({id:i,...dados});if(j.ok){if(j.codigo){M[i]=j.codigo;guarda()}msg(i,'')}else msg(i,j.erro||'Não salvou. Tente de novo.');draw()}catch{msg(i,'Sem conexão. Confira a internet e tente de novo.')}bt.disabled=false}
+$('lista').addEventListener('submit',e=>{e.preventDefault();const f=e.target,b=f.querySelector('button'),i=f.dataset.i;
+ const n=$('n-'+i).value.trim();if(!f.classList.contains('ab')){f.classList.add('ab');b.textContent='Salvar meu nome';$('n-'+i).focus();return}if(!n)return msg(i,'Escreva seu nome.');enviar(i,{acao:'reservar',nome:n},b)});
+$('lista').addEventListener('click',e=>{const b=e.target.closest('[data-x]');if(!b)return;
+ if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Toque de novo para confirmar';setTimeout(()=>{delete b.dataset.ok;b.textContent='Desistir desta opção'},4000);return}
+ enviar(b.dataset.x,{acao:'liberar',codigo:M[b.dataset.x]},b)});
+if(PIX){$('chave').textContent=PIX;$('cpix').disabled=false;if(PIX_NOME)$('pn').textContent='Confira o nome antes de pagar: '+PIX_NOME}
+$('cpix').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(PIX);$('cpix').textContent='Chave copiada';setTimeout(()=>$('cpix').textContent='Copiar chave Pix',2500)}catch{$('pn').textContent='Segure o dedo na chave para copiar.'}});
+$('cp').addEventListener('click',async()=>{const t='*Ceia da virada: quem leva o quê*\n'+S.map(([h,l])=>'\n*'+h+'*\n'+l.map(([i,n])=>'- '+n+': '+(nome(i)||'LIVRE')).join('\n')).join('\n');
+ try{await navigator.clipboard.writeText(t);$('cp').textContent='Lista copiada';setTimeout(()=>$('cp').textContent='Copiar lista para o grupo',2500)}catch{$('txt').hidden=false;$('txt').value=t;$('txt').select()}});
+const ler=()=>api().then(draw).catch(()=>{if(!on)$('st').textContent='Não consegui carregar a lista. Recarregue a página.'});
+draw();
+if(!API)$('st').textContent='O site ainda não está ligado à planilha.';
+else{ler();setInterval(()=>{if(!document.hidden)ler()},20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)ler()})}
+}</script></body></html>
